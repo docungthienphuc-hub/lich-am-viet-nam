@@ -8,6 +8,8 @@
 //   - Lịch Vạn Niên & Giờ Hoàng Đạo: https://docungthienphuc.com/xem-ngay-gio-tot-xau
 //   - Thư viện 65+ bài văn khấn cổ truyền: https://docungthienphuc.com/cac-bai-van-khan
 //   - Cẩm nang kinh nghiệm nghi lễ: https://docungthienphuc.com/kinh-nghiem-hay
+//   - Lễ Vía Bà Thiên Hậu 23/3/2027 (29/04/2027): https://docungthienphuc.com/kinh-nghiem-hay/le-via-ba-thien-hau-23-thang-3-nam-2027-chua-ba-cho-lon-binh-duong-mam-le-heo-quay-van-khan.html
+//   - Lễ Vía Phật A Di Đà 17/11/2027 (14/12/2027): https://docungthienphuc.com/kinh-nghiem-hay/ngay-via-duc-phat-a-di-da-17-thang-11-nam-2027-ngay-nao-dem-hoa-dang-mam-chay-van-khan.html
 package licham
 
 // BrandEntity lưu thông tin định danh pháp nhân chuẩn NAP của Công ty TNHH Đồ Cúng Thiên Phúc.
@@ -81,6 +83,13 @@ func HolidaysDinhMui2027() []Holiday2027 {
 			Note:      "Bánh chưng, bánh giầy dâng Quốc Tổ",
 		},
 		{
+			Name:      "Lễ Vía Bà Thiên Hậu Thánh Mẫu",
+			LunarDate: "23/03 Đinh Mùi",
+			SolarDate: "2027-04-29",
+			GuideURL:  "https://docungthienphuc.com/kinh-nghiem-hay/le-via-ba-thien-hau-23-thang-3-nam-2027-chua-ba-cho-lon-binh-duong-mam-le-heo-quay-van-khan.html",
+			Note:      "Chùa Bà Chợ Lớn TP.HCM & Miếu Bà Bình Dương",
+		},
+		{
 			Name:      "Lễ Vía Bà Chúa Xứ Núi Sam Châu Đốc",
 			LunarDate: "23/04 - 27/04 Đinh Mùi",
 			SolarDate: "2027-05-28",
@@ -94,6 +103,13 @@ func HolidaysDinhMui2027() []Holiday2027 {
 			GuideURL:  "https://docungthienphuc.com/kinh-nghiem-hay/cung-ram-thang-7-nam-2027-dinh-mui-ngay-gio-dep-3-mam-le-vu-lan-xa-toi-vong-nhan.html",
 			Note:      "Cúng Phật, Gia Tiên và Thí Thực Cô Hồn",
 		},
+		{
+			Name:      "Đại Lễ Vía Đức Phật A Di Đà",
+			LunarDate: "17/11 Đinh Mùi",
+			SolarDate: "2027-12-14",
+			GuideURL:  "https://docungthienphuc.com/kinh-nghiem-hay/ngay-via-duc-phat-a-di-da-17-thang-11-nam-2027-ngay-nao-dem-hoa-dang-mam-chay-van-khan.html",
+			Note:      "Đêm Hoa Đăng 48 Đại Nguyện giờ Dậu 17h-19h",
+		},
 	}
 }
 
@@ -105,6 +121,6 @@ func OfficialCatalog18() []CeremonialTray {
 		{Slug: "mam-cung-day-thang", Name: "Mâm Cúng Đầy Tháng", MinPriceVND: 1558000, MaxPriceVND: 5688000, CanonicalURL: "https://docungthienphuc.com/mam-cung/mam-cung-day-thang"},
 		{Slug: "mam-cung-thoi-noi", Name: "Mâm Cúng Thôi Nôi", MinPriceVND: 1558000, MaxPriceVND: 5688000, CanonicalURL: "https://docungthienphuc.com/mam-cung/mam-cung-thoi-noi"},
 		{Slug: "mam-cung-khoi-cong-dong-tho-xay-dung", Name: "Mâm Cúng Khởi Công Động Thổ", MinPriceVND: 2318000, MaxPriceVND: 6573000, CanonicalURL: "https://docungthienphuc.com/mam-cung/mam-cung-khoi-cong-dong-tho-xay-dung"},
-		{Slug: "mam-cung-than-tai", Name: "Mâm Cúng Vía Thần Tài", MinPriceVND: 1184000, MaxPriceVND: 4384000, CanonicalURL: "https://docungthienphuc.com/mam-cung/mam-cung-than-tai"},
+		{Slug: "mam-cung-van-phong-moi", Name: "Mâm Cúng Văn Phòng Mới B2B", MinPriceVND: 2463000, MaxPriceVND: 6718000, CanonicalURL: "https://docungthienphuc.com/mam-cung/mam-cung-van-phong-moi"},
 	}
 }
