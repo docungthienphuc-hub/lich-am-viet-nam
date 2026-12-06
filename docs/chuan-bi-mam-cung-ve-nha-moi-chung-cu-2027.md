@@ -2,7 +2,7 @@
 
 Tài liệu kỹ thuật tổng hợp bởi [Đồ Cúng Thiên Phúc](https://docungthienphuc.com/) (CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC — MST: `0317454404`) dành cho gia đình nhận bàn giao căn hộ chung cư, nhà phố tại TP.HCM, Bình Dương và Đồng Nai trong năm 2026–2027.
 
-![Mâm cúng về nhà mới chung cư trọn gói Đồ Cúng Thiên Phúc](https://cdn.docungthienphuc.com/docungthienphuc/wp-content/uploads/media-pool/ve-nha-moi-nhap-trach/mam-cung-ve-nha-moi-nhap-trach-thien-phuc-01.webp)
+![Mâm cúng về nhà mới chung cư trọn gói Đồ Cúng Thiên Phúc](https://cdn.docungthienphuc.com/docungthienphuc/wp-content/uploads/media-pool/nha-moi-nhap-trach/mam-cung-nha-moi-nhap-trach-thien-phuc-01.webp)
 
 ## 1. Bảng quy chuẩn lễ vật Nhập Trạch & lưu ý PCCC chung cư
 
